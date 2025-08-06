@@ -1,0 +1,15 @@
+﻿@{
+    ViewBag.Title = "Conversor de Temperatura";
+}
+
+<h2>Conversor de Celsius a Fahrenheit</h2>
+
+@using (Html.BeginForm("Convertir", "Temperatura", FormMethod.Post))
+{
+    <div>
+        <label>Temperatura en Celsius:</label>
+        <input type="number" name="celsius" required step="any" />
+    </div>
+    <br />
+    <button type="submit">Convertir</button>
+}

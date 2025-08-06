@@ -1,0 +1,13 @@
+﻿@model Celsius_a_Fahrenheit.Models.Temperatura
+@{
+    ViewBag.Title = "Resultado de Conversión";
+}
+
+<h2>Resultado de la Conversión</h2>
+
+<p>
+    <strong>@Model.Celsius</strong> grados Celsius son
+    <strong>@Model.Fahrenheit</strong> grados Fahrenheit.
+</p>
+
+<a href="@Url.Action("Index", "Temperatura")">Realizar otra conversión</a>
